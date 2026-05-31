@@ -1,0 +1,10 @@
+venv/
+.ipynb_checkpoints/
+**pycache**/
+
+dataset/
+
+*.h5
+*.keras
+
+.DS_Store
